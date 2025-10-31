@@ -1,5 +1,7 @@
-transformers
-torch
-gradio
+transformers>=4.39,<5
+torch>=2.2,<3
+# Use Gradio 3.x (compatible with Pydantic v1) to avoid Rust-based pydantic_core
+gradio>=3.33,<3.51
+pydantic<2
 
 
